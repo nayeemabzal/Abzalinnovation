@@ -76,7 +76,9 @@ export default function useDocumentMetadata({
     const previousCanonical = canonical.href;
     canonical.href = url;
 
-    const schemaElement = schema ? document.createElement("script") : undefined;
+    const initialSchema = Array.from(document.querySelectorAll<HTMLScriptElement>("script[data-page-schema]"))
+      .find((element) => element.dataset.pageSchema === schemaId && element.dataset.seoStatic === "true");
+    const schemaElement = schema && !initialSchema ? document.createElement("script") : undefined;
     if (schemaElement && schema) {
       schemaElement.type = "application/ld+json";
       schemaElement.dataset.pageSchema = schemaId;

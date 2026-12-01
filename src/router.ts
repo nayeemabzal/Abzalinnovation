@@ -1,7 +1,14 @@
 // Lightweight SPA router — pushState navigation with event dispatch
 
 const ROUTE_CHANGE_EVENT = "routechange";
-const SHOWCASE_ROUTES = new Set(["/", "/atlas", "/volt", "/build", "/one-better", "/studio", "/studio-kids", "/abzal-studio-kids", "/earth"]);
+// Each public route has a unique initial HTML head. Keep document navigation in production.
+const DOCUMENT_ROUTES = new Set([
+  "/", "/atlas", "/volt", "/build", "/one-better",
+  "/studio", "/studio-kids", "/earth", "/about", "/contact",
+  "/products", "/faq", "/privacy-policy", "/terms-of-use", "/flip-tracker",
+  "/one-better/privacy", "/one-better/support", "/one-better/terms", "/abzal-studio-kids", "/flip",
+  "/one-better/privacy-policy", "/one-better/terms-of-use",
+]);
 
 /** Push a new route and trigger re-render. */
 export function navigate(href: string, e?: React.MouseEvent) {
@@ -24,7 +31,7 @@ export function navigate(href: string, e?: React.MouseEvent) {
     return;
   }
 
-  if (import.meta.env.PROD && SHOWCASE_ROUTES.has(url.pathname.replace(/\/+$/, "") || "/")) {
+  if (import.meta.env.PROD && DOCUMENT_ROUTES.has(url.pathname.replace(/\/+$/, "") || "/")) {
     window.location.assign(url.href);
     return;
   }

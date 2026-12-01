@@ -1,0 +1,135 @@
+[
+  {
+    "path": "/",
+    "title": "Abzal Innovation | Software, Music, Stories & Learning",
+    "description": "Explore Abzal Volt, Land Use Atlas, original music, children’s stories and interactive learning from Abzal Innovation.",
+    "kind": "showcase",
+    "file": "showcase/index.html"
+  },
+  {
+    "path": "/atlas",
+    "title": "Land Use Atlas | Parcel & Zoning Research",
+    "description": "Explore parcel boundaries, zoning districts and permitted uses with Land Use Atlas. Coverage varies; research is not an official zoning determination.",
+    "kind": "showcase",
+    "file": "showcase/atlas.html"
+  },
+  {
+    "path": "/volt",
+    "title": "Abzal Volt | Electrical Contractor Software",
+    "description": "Explore estimates, projects, job costs and field workflows for electrical contractors. Try the Abzal Volt demo.",
+    "kind": "showcase",
+    "file": "showcase/volt.html"
+  },
+  {
+    "path": "/build",
+    "title": "Abzal Build | Construction Project Management",
+    "description": "Preview Abzal Build, a construction project management tool in development for builders and renovators. Ask about the waitlist.",
+    "kind": "showcase",
+    "file": "showcase/build.html"
+  },
+  {
+    "path": "/one-better",
+    "title": "One Better | Small Daily Missions & Personal Progress",
+    "description": "Explore One Better, an app concept for five small daily choices, goals and personal progress. Try a sample day and ask about availability.",
+    "kind": "showcase",
+    "file": "showcase/one-better.html"
+  },
+  {
+    "path": "/studio",
+    "title": "Abzal Studio | Original Music & Music Videos",
+    "description": "Listen to original Abzal Studio releases inspired by Guyana, the Caribbean and beyond. Find music on Spotify, Apple Music and YouTube.",
+    "kind": "showcase",
+    "file": "showcase/music.html"
+  },
+  {
+    "path": "/studio-kids",
+    "title": "The Kingdom of Living Colors | Abzal Studio Kids",
+    "description": "Discover The Enchanted Paintbrushes Book 1, a magical adventure with Amaya and Amelia, now on Kindle. Explore family storytime, crafts and science.",
+    "kind": "showcase",
+    "file": "showcase/studio-kids.html",
+    "image": "/showcase/enchanted-paintbrushes-kindle.webp",
+    "imageAlt": "The Kingdom of Living Colors Kindle book cover",
+    "imageWidth": 720,
+    "imageHeight": 1030
+  },
+  {
+    "path": "/earth",
+    "title": "Earth Time Machine | Explore Earth Through Time",
+    "description": "Explore Earth’s past, present and an imagined future through an interactive globe, from the dinosaur era and Ice Age to today.",
+    "kind": "showcase",
+    "file": "showcase/earth-time-machine.html"
+  },
+  {
+    "path": "/about",
+    "title": "About the company | Abzal Innovation",
+    "description": "Learn about Abzal Innovation and its focus on electrical, construction and municipal workflows.",
+    "kind": "legacy",
+    "file": "seo-pages/about.html"
+  },
+  {
+    "path": "/contact",
+    "title": "Contact and product questions | Abzal Innovation",
+    "description": "Contact Abzal Innovation for product questions, walkthroughs, municipal workflows or an early conversation about Build.",
+    "kind": "legacy",
+    "file": "seo-pages/contact.html"
+  },
+  {
+    "path": "/products",
+    "title": "Products and availability | Abzal Innovation",
+    "description": "Choose an Abzal product by workflow. Volt and Land Use Atlas have dedicated sites; Build is in development and explore One Better and ask about current availability.",
+    "kind": "legacy",
+    "file": "seo-pages/products.html"
+  },
+  {
+    "path": "/faq",
+    "title": "Product questions | Abzal Innovation",
+    "description": "Answers about Abzal products, separate workspaces, availability and how to reach the team.",
+    "kind": "legacy",
+    "file": "seo-pages/faq.html"
+  },
+  {
+    "path": "/privacy-policy",
+    "title": "Website privacy policy | Abzal Innovation",
+    "description": "Read how Abzal Innovation handles website inquiries and information.",
+    "kind": "legacy",
+    "file": "seo-pages/privacy-policy.html"
+  },
+  {
+    "path": "/terms-of-use",
+    "title": "Website terms of use | Abzal Innovation",
+    "description": "Read the terms for using the Abzal Innovation company website.",
+    "kind": "legacy",
+    "file": "seo-pages/terms-of-use.html"
+  },
+  {
+    "path": "/flip-tracker",
+    "title": "Abzal Flip Tracker - House Flip Project Tracker",
+    "description": "Abzal Flip Tracker is a mobile-first tracker for house-flip projects, expenses, acquisition costs, receipts, calendars, documents, and portfolio performance.",
+    "kind": "legacy",
+    "file": "seo-pages/flip-tracker.html"
+  },
+  {
+    "path": "/one-better/privacy",
+    "title": "One Better Privacy Policy - Abzal Innovation",
+    "description": "Privacy policy for the One Better mobile app, including local data storage, app updates, notifications, feedback, and deletion.",
+    "kind": "legacy",
+    "file": "seo-pages/one-better--privacy.html",
+    "schemaId": "one-better-privacy"
+  },
+  {
+    "path": "/one-better/support",
+    "title": "One Better Support - Abzal Innovation",
+    "description": "Help, common questions, privacy links, and email support for the One Better mobile app.",
+    "kind": "legacy",
+    "file": "seo-pages/one-better--support.html",
+    "schemaId": "one-better-support"
+  },
+  {
+    "path": "/one-better/terms",
+    "title": "One Better Terms of Use - Abzal Innovation",
+    "description": "Terms governing use of the One Better mobile app from Abzal Innovation.",
+    "kind": "legacy",
+    "file": "seo-pages/one-better--terms.html",
+    "schemaId": "one-better-terms"
+  }
+]

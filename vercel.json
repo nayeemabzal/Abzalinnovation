@@ -9,6 +9,21 @@
       "source": "/abzal-studio-kids",
       "destination": "/studio-kids",
       "permanent": true
+    },
+    {
+      "source": "/flip",
+      "destination": "/flip-tracker",
+      "permanent": true
+    },
+    {
+      "source": "/one-better/privacy-policy",
+      "destination": "/one-better/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/one-better/terms-of-use",
+      "destination": "/one-better/terms",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -49,8 +64,49 @@
       "destination": "/showcase/earth-time-machine.html"
     },
     {
-      "source": "/(.*)",
-      "destination": "/legacy-shell.html"
+      "source": "/about",
+      "destination": "/seo-pages/about.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/seo-pages/contact.html"
+    },
+    {
+      "source": "/products",
+      "destination": "/seo-pages/products.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/seo-pages/faq.html"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/seo-pages/privacy-policy.html"
+    },
+    {
+      "source": "/terms-of-use",
+      "destination": "/seo-pages/terms-of-use.html"
+    },
+    {
+      "source": "/flip-tracker",
+      "destination": "/seo-pages/flip-tracker.html"
+    },
+    {
+      "source": "/one-better/privacy",
+      "destination": "/seo-pages/one-better--privacy.html"
+    },
+    {
+      "source": "/one-better/support",
+      "destination": "/seo-pages/one-better--support.html"
+    },
+    {
+      "source": "/one-better/terms",
+      "destination": "/seo-pages/one-better--terms.html"
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "seo-web-019-review": false
+    }
+  }
 }
